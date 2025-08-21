@@ -177,21 +177,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - TensorFlow and Flutter communities
 - Open-source contributors and maintainers
 
-## 📞 Contact
-
-- **Project Link**: [https://github.com/yourusername/NekoPlant](https://github.com/yourusername/NekoPlant)
-- **Email**: bcs23090033@student.uts.edu.my
-- **Issues**: [GitHub Issues](https://github.com/yourusername/NekoPlant/issues)
-
-## 🔄 Updates
-
-- **v1.0.0**: Initial release with basic disease recognition
-- **v1.1.0**: Added mobile app with Flutter
-- **v1.2.0**: Enhanced UI and added treatment recommendations
-- **v1.3.0**: Added chatbot functionality and improved accuracy
-
 ---
 
 **Made with ❤️ for healthier plants and a greener world! 🌱**
+
 
 *NekoPlant - Helping Plants Thrive, One Leaf at a Time*
